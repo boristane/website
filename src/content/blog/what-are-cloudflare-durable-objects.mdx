@@ -586,6 +586,7 @@ Here's my mini-decision framework:
 **Be careful with:**
 - Very high traffic to a single ID (DOs are single-threaded per instance)
 - Long-running CPU-intensive tasks (use queues + regular workers instead)
+- Memory: every Durable Object in an isolate shares the same 128 MB limit, and your code bundle counts towards it. In production at Polylane we hit this hard: here's [how we fixed our Durable Objects memory exceeded errors](https://polylane.com/blog/how-we-fixed-our-cloudflare-durable-objects-memory-exceeded-errors/)
 
 ## Common Pitfalls I Learned the Hard Way
 

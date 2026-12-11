@@ -58,6 +58,7 @@ ${siteConfig.bio}
 ## Contact & Social
 
 - Website: ${siteUrl}
+- Polylane (founder): https://polylane.com
 ${socialLinks}
 
 ## Blog Posts

@@ -23,10 +23,11 @@ const personSchema = {
   "@type": "Person",
   "name": siteConfig.author,
   "url": siteUrl,
-  "jobTitle": "Engineering Lead",
+  "jobTitle": "Founder",
   "worksFor": {
     "@type": "Organization",
-    "name": "Cloudflare"
+    "name": "Polylane",
+    "url": "https://polylane.com"
   },
   "description": siteConfig.bio,
   "sameAs": siteConfig.footerNavLinks.map(link => link.href)
@@ -72,6 +73,7 @@ const personSchema = {
       <h2>Contact & Social</h2>
       <ul>
         <li>Website: <a href={siteUrl}>{siteUrl}</a></li>
+        <li>Polylane (founder): <a href="https://polylane.com">https://polylane.com</a></li>
         {siteConfig.footerNavLinks.map(link => (
           <li>{link.text}: <a href={link.href}>{link.href}</a></li>
         ))}
